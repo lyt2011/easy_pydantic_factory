@@ -1,6 +1,7 @@
 [project]
 name = "easy-factory"
 version = "1.0.0"
+license = "LicenseRef-MITNC-1.0"
 description = "Pydantic model factory with field-based dispatch"
 requires-python = ">=3.11"
 dependencies = [
